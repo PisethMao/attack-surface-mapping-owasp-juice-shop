@@ -115,3 +115,39 @@ flowchart TD
     A --> Other
     A --> API
 ```
+
+## Attack Surface Mapping – OWASP Juice Shop
+
+```text
+OWASP Juice Shop
+|
+├── Homepage
+│   └── Product Listing
+│
+├── Product Features
+│   ├── Product Search
+│   ├── Product Details
+│   └── Add to Basket
+│
+├── Account
+│   ├── Login
+│   ├── Registration
+│   └── Password / Token related functions
+│
+├── Basket
+│   ├── View Basket
+│   └── Basket Items
+│
+├── Other Features
+│   ├── Language Selection
+│   ├── Score Board Challenge
+│   └── Contact / Feedback
+│
+└── Backend API
+    ├── /rest/admin/application-configuration
+    ├── /api/Challenges/?name=Score%20Board
+    ├── /api/Quantities/
+    ├── /api/Products
+    ├── /api/BasketItems
+    └── /rest/products/search?q=
+```
